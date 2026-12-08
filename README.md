@@ -6,7 +6,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Devanandh+%F0%9F%91%8B;Aspiring+Software+Developer+%F0%9F%92%BB;QA+Tester+%7C+Cyber+Security+%F0%9F%94%90;Certified+Ethical+Hacker+(CEH+v13);Building+Responsive+Web+Apps+%F0%9F%9A%80;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1)](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Devanandh+%F0%9F%91%8B;Aspiring+Software+Developer+%F0%9F%92%BB;QA+Tester+%7C+Cyber+Security+%F0%9F%94%90;Certified+Ethical+Hacker+(CEH+v13);Building+Responsive+Web+Apps+%F0%9F%9A%80;Always+Learning%2C+Always+Growing+%F0%9F%8C%B1)
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Deva468&style=flat-square&color=70a5fd&label=Profile+Views)](https://github.com/Deva468)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devanandh%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devanandh-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Devanandh%20K-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devanandh-k-csa)
 [![Portfolio](https://img.shields.io/badge/Portfolio-devanandhk.vercel.app-BF91F3?style=flat-square&logo=vercel&logoColor=white)](https://devanandhk.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-devanandhkathirvel%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:devanandhkathirvel@gmail.com)
 
@@ -294,7 +294,7 @@ I'm **Devanandh K**, a final-year B.E. Computer Science and Engineering (Cyber S
 
 *"Build fast. Break things. Learn faster."* 🚀
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devanandh-k)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/devanandh-k-csa)
 [![Portfolio](https://img.shields.io/badge/Visit%20Portfolio-BF91F3?style=flat-square&logo=vercel&logoColor=white)](https://devanandhk.vercel.app/)
 [![GitHub](https://img.shields.io/badge/Follow%20on%20GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Deva468)
 
